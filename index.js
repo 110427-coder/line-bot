@@ -38,7 +38,7 @@ function handleEvent(event) {
 
   // 根據使用者輸入內容判斷回覆邏輯
   if (userText === '你好') {
-    replyText = '我是XXX的機器人';
+    replyText = '我是陳勁霖的機器人';
   } else {
     replyText = '請輸入 你好';
   }
